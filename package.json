@@ -27,5 +27,18 @@
     "typescript": "~7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
-  }
+  },
+  "description": "Design, test and export Model Context Protocol tools in the browser.",
+  "homepage": "https://mcp-studio-akshaj.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/akx-vishnu/mcp-studio.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "devtools",
+    "react"
+  ],
+  "license": "MIT"
 }

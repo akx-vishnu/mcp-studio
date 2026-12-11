@@ -1,5 +1,9 @@
 # MCP Studio
 
+**Live: https://mcp-studio-akshaj.vercel.app**
+
+![mcp-studio running at https://mcp-studio-akshaj.vercel.app](docs/screenshot.png)
+
 Design, test and export Model Context Protocol tools in the browser. No sign-up, no API keys.
 
 **Status:** in progress. Not yet deployed.
