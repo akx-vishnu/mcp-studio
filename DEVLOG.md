@@ -20,9 +20,9 @@ MCP is the strongest 2026 developer trend in the queue and nothing like it is in
 
 **Status:**
 - `npm run lint`, `npm run typecheck`, `npm test` (44 tests), `npm run build`: all pass.
-- Browser test in the built-in preview: NOT done. The user declined starting the dev server.
-- Not shipped: no GitHub repo, no push, no Vercel project.
+- Browser test in the built-in preview: done on 2026-12-09 after the user allowed the preview. Main flow: add_note returned `ok` with the expected JSON and two protocol log entries. Error case: invalid args were rejected client-side with both errors listed. No console errors.
+- Not shipped: no GitHub repo, no push, no Vercel project yet.
 
 **Lesson:** test the UI through the same channel the user will use. Pure-function tests alone do not prove the wiring works.
 
-**Screenshots:** none yet (pending the browser test; will go to `marketing\`).
+**Screenshots:** not saved yet (the browser tool returns images inline, not files). Capture them to `marketing\` in the next run.
