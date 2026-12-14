@@ -102,3 +102,6 @@ button.tab.on { background: var(--accent); color: var(--accent-ink); border-colo
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+.credit { margin-top: 1.5rem; text-align: center; color: var(--muted); font-size: 0.85rem; }
+.credit a { color: var(--accent); }
